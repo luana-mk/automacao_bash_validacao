@@ -1,0 +1,266 @@
+[
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":5,\"property\":\"bucketName\",\"value\":\"prod-dnitpncv-zip-files-from-device\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":6,\"property\":\"queueToSQS\",\"value\":\"https://sqs.us-west-2.amazonaws.com/381789704313/prod-dnitpncv\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":7,\"property\":\"sendToSQS\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":8,\"property\":\"activeSendOnline\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":9,\"property\":\"waitingTimeToResend\",\"value\":\"60\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":10,\"property\":\"sendOldInformationFirst\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":12,\"property\":\"activeGenerateSior\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":13,\"property\":\"activeSendSior\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":14,\"property\":\"typeExportSiorViolation\",\"value\":\"\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":15,\"property\":\"offlineSior\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":17,\"property\":\"configFTPAddress\",\"value\":\"SOLICITAR\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":18,\"property\":\"configFTPPort\",\"value\":\"21\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":21,\"property\":\"configFTPSecure\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":22,\"property\":\"directoryFTPViolationSior\",\"value\":\"/arquivos/infracao/remessa/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":23,\"property\":\"directoryFTPFlowSior\",\"value\":\"/arquivos/contagem/remessa/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":24,\"property\":\"pathSiorSended\",\"value\":\"/var/velsis/exportacaoEnviados/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":25,\"property\":\"pathSior\",\"value\":\"/var/velsis/exportacao/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":26,\"property\":\"limitSendExportation\",\"value\":\"300\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":27,\"property\":\"activeOfflineCollect\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":28,\"property\":\"passwordMQ\",\"value\":\"V3ls1s@123\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":29,\"property\":\"userMQ\",\"value\":\"velsis\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":30,\"property\":\"activeSendWeighing\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":31,\"property\":\"limitSendWeighing\",\"value\":\"10\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":33,\"property\":\"activeSendLogEventEquipment\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":34,\"property\":\"limitSendLogEventEquipment\",\"value\":\"300\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":35,\"property\":\"sendInformationOldDays\",\"value\":\"60\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":36,\"property\":\"activeSendTotals\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":37,\"property\":\"startSend\",\"value\":\"2019-08-01 00:00:00\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":38,\"property\":\"activeSendImageTest\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":39,\"property\":\"tempDir\",\"value\":\"/var/velsis/tmp/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":40,\"property\":\"limitImageTest\",\"value\":\"10\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":41,\"property\":\"activeSendViolation\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":42,\"property\":\"activeSendFlow\",\"value\":\"true\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":43,\"property\":\"activeSendImageFlow\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":44,\"property\":\"limitSendViolation\",\"value\":\"10\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":45,\"property\":\"limitSendFlow\",\"value\":\"300\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":46,\"property\":\"directorySended\",\"value\":\"/var/velsis/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":47,\"property\":\"reenvioIncompletas\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":19,\"property\":\"configFTPPassword\",\"value\":\"\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":20,\"property\":\"configFTPUsername\",\"value\":\"\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":4,\"property\":\"urlBifrost\",\"value\":\"http://172.16.1.66:8186/\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":32,\"property\":\"ipMQ\",\"value\":\"172.16.1.24\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":11,\"property\":\"activeSendExportation\",\"value\":\"false\",\"contract\":1}",
+      "idRegister":null
+   },
+   {
+      "id":207,
+      "description":"Update the properties Heimdall",
+      "details":"{\"id\":16,\"property\":\"startSendSior\",\"value\":\"2019-12-19 00:00:00\",\"contract\":1}",
+      "idRegister":null
+   }
+]
